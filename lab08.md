@@ -5,4 +5,4 @@
 4. ได้ลองทำ Matcher ของการทำเทส
 5. ได้ลองใช้ butterknife ในการดักจับการกดปุ่ม
 6. ได้ทำความเข้าใจ preference
-![](https://78.media.tumblr.com/c6363a67855211c55a5911ba83266e8c/tumblr_inline_ou20z210z11t02v64_540.png)
+![](https://78.media.tumblr.com/5d022d4ef3938b4684aef8e61d1ef4c3/tumblr_otlwf0CFVv1vcd4nlo1_r1_500.gif)
