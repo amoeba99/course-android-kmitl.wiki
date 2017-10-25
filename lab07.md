@@ -4,4 +4,4 @@
 3. ได้รู้จักพวก adapter class
 4. ได้วิธีการทำ menu
 5. ได้รู้วิธีการเปลี่ยน theme app แบบเบื้องต้น
-![](https://78.media.tumblr.com/4774ee7891212065e99ec9687a07408a/tumblr_nivhtwiGWB1u56oe8o1_1280.gif)
+![](https://78.media.tumblr.com/4774ee7891212065e99ec9687a07408a/tumblr_nivhtwiGWB1u56oe8o1_500.gif)
