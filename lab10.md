@@ -6,4 +6,4 @@
 
 ขอขอบคุณแนวคิดจาก http://www.somkiat.cc/java-validate-data-with-no-if/
 
-![](https://www.tumblr.com/search/touhou+gif#)
+![](https://78.media.tumblr.com/08a3491cbb278cbd1e1c508b9b91b44f/tumblr_ocohm0xjqZ1ujp8qzo1_500.gif)
